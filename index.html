@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DAR ONLINE SALESMAN - ADB</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f4f7fb;
+color:#333;
+}
+
+.header{
+background:white;
+padding:20px;
+text-align:center;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.logo{
+width:280px;
+max-width:90%;
+margin-bottom:10px;
+}
+
+.header h1{
+color:#0d47a1;
+font-size:26px;
+}
+
+.header p{
+color:#d32f2f;
+font-weight:bold;
+}
+
+.search-box{
+padding:15px;
+background:white;
+}
+
+.search-box input{
+width:100%;
+padding:12px;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:15px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:15px;
+}
+
+.rayon{
+margin-bottom:25px;
+}
+
+.rayon-title{
+background:#0d47a1;
+color:white;
+padding:12px;
+border-radius:10px;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:12px;
+margin-bottom:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.info{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.avatar{
+width:45px;
+height:45px;
+border-radius:50%;
+background:#0d47a1;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+font-size:18px;
+}
+
+.name{
+font-weight:bold;
+font-size:16px;
+}
+
+.area{
+font-size:13px;
+color:#666;
+}
+
+.btn{
+background:#e53935;
+color:white;
+text-decoration:none;
+padding:10px 15px;
+border-radius:8px;
+font-weight:bold;
+}
+
+.btn:hover{
+background:#c62828;
+}
+
+.footer{
+text-align:center;
+padding:20px;
+font-size:12px;
+color:#666;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+<img src="logo-adb.png" class="logo">
+<h1>DAR ONLINE SALESMAN</h1>
+<p>PT. ANUGRAH DAMAI BERJAYA</p>
+</div>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Cari nama salesman...">
+</div>
+
+<div class="container" id="salesContainer">
+
+<div class="rayon">
+<div class="rayon-title">RAYON A</div>
+
+<div class="card">
+<div class="info">
+<div class="avatar">C</div>
+<div>
+<div class="name">CANVAS 2</div>
+<div class="area">Rayon A</div>
+</div>
+</div>
+<a class="btn" href="https://docs.google.com/spreadsheets/d/1BwyQZTWYoWEBKAjH8CGZsoEzOScxpFaH8VMhxr8xMxg" target="_blank">BUKA</a>
+</div>
+
+<div class="card">
+<div class="info">
+<div class="avatar">C</div>
+<div>
+<div class="name">CANVAS 1</div>
+<div class="area">Rayon A</div>
+</div>
+</div>
+<a class="btn" href="https://docs.google.com/spreadsheets/d/1q59kksy-sJlrD0TRmalZV8GpbPnbsQf1wI-YYqsH7L8" target="_blank">BUKA</a>
+</div>
+
+<div class="card">
+<div class="info">
+<div class="avatar">J</div>
+<div>
+<div class="name">JAMIL</div>
+<div class="area">Rayon A</div>
+</div>
+</div>
+<a class="btn" href="https://docs.google.com/spreadsheets/d/1ujfNqB6_tzoWpUZbix1rAqMXyxrLKX9RJ_Kk2DHM5C8" target="_blank">BUKA</a>
+</div>
+
+<div class="card">
+<div class="info">
+<div class="avatar">E</div>
+<div>
+<div class="name">EGI</div>
+<div class="area">Rayon A</div>
+</div>
+</div>
+<a class="btn" href="https://docs.google.com/spreadsheets/d/1uBgRqOy43sJ0SYbdvA-RyuC7j4ATPM9XjclkVa8CE7Y" target="_blank">BUKA</a>
+</div>
+
+<div class="card">
+<div class="info">
+<div class="avatar">H</div>
+<div>
+<div class="name">HADI</div>
+<div class="area">Rayon A</div>
+</div>
+</div>
+<a class="btn" href="https://docs.google.com/spreadsheets/d/1E7X9fKFzxCb2_DOo0ptmlINPrbG4i2Y04B9dsZ9QH3c" target="_blank">BUKA</a>
+</div>
+
+</div>
+
+<div class="rayon">
+<div class="rayon-title">RAYON B</div>
+
+<div class="card"><div class="info"><div class="avatar">D</div><div><div class="name">DIKI</div><div class="area">Rayon B</div></div></div><a class="btn" href="https://docs.google.com/spreadsheets/d/1j01Uw23LaU8_gqHLmiP4fX2w_1w-_hwBxuQT8MUtYo4" target="_blank">BUKA</a></div>
+
+<div class="card"><div class="info"><div class="avatar">S</div><div><div class="name">SETIADI</div><div class="area">Rayon B</div></div></div><a class="btn" href="https://docs.google.com/spreadsheets/d/1xfzMDOqwqlIjDWkXTkOB2QDE6h77gjeYMr7IqC4bmlA" target="_blank">BUKA</a></div>
+
+<div class="card"><div class="info"><div class="avatar">T</div><div><div class="name">TEGUH</div><div class="area">Rayon B</div></div></div><a class="btn" href="https://docs.google.com/spreadsheets/d/1PYS-cJR27tY3F6pWAl_w5Ej0aQ4RZ0BQTuxoJj-rEvg" target="_blank">BUKA</a></div>
+
+<div class="card"><div class="info"><div class="avatar">A</div><div><div class="name">AEF</div><div class="area">Rayon B</div></div></div><a class="btn" href="https://docs.google.com/spreadsheets/d/1DBnPh15T0ki87S2Wh5f3Zu-qSVc7XrLdAe8fSNYgzoE" target="_blank">BUKA</a></div>
+</div>
+
+<div class="rayon">
+<div class="rayon-title">RAYON C</div>
+
+<div class="card"><div class="info"><div class="avatar">D</div><div><div class="name">DENI</div><div class="area">Rayon C</div></div></div><a class="btn" href="https://docs.google.com/spreadsheets/d/1e1GgN8yPUiCBA7ITrOmTzOV00YXwiYKQFowUpabxSMs" target="_blank">BUKA</a></div>
+
+<div class="card"><div class="info"><div class="avatar">A</div><div><div class="name">ANWAR</div><div class="area">Rayon C</div></div></div><a class="btn" href="https://docs.google.com/spreadsheets/d/1_Sc9I9_QMt2UDVH0W8lStwTnyYZeZPrjfM53SqE-2q0" target="_blank">BUKA</a></div>
+
+<div class="card"><div class="info"><div class="avatar">R</div><div><div class="name">RIKI</div><div class="area">Rayon C</div></div></div><a class="btn" href="https://docs.google.com/spreadsheets/d/191RdvbivyMELQHlf9ucfeeahxIGx7oz8i5Qvk01uNws" target="_blank">BUKA</a></div>
+</div>
+
+<div class="rayon">
+<div class="rayon-title">RAYON D</div>
+
+<div class="card"><div class="info"><div class="avatar">A</div><div><div class="name">ANDRI</div><div class="area">Rayon D</div></div></div><a class="btn" href="https://docs.google.com/spreadsheets/d/1uVrwim4npMTcc_zWFZSpr5GOhMcbvgqiapWnLCt-o2g" target="_blank">BUKA</a></div>
+
+<div class="card"><div class="info"><div class="avatar">H</div><div><div class="name">HARVI</div><div class="area">Rayon D</div></div></div><a class="btn" href="https://docs.google.com/spreadsheets/d/1fGEkt4StwG32hFMgtSiVW8FLmmLzcmGtwzpFeEOhSKc" target="_blank">BUKA</a></div>
+
+</div>
+
+</div>
+
+<div class="footer">
+ADB Sales Monitoring System © 2026
+</div>
+
+<script>
+document.getElementById('searchInput').addEventListener('keyup', function() {
+const filter = this.value.toUpperCase();
+const cards = document.querySelectorAll('.card');
+
+cards.forEach(card => {
+const text = card.innerText.toUpperCase();
+card.style.display = text.includes(filter) ? '' : 'none';
+});
+});
+</script>
+
+</body>
+</html>
